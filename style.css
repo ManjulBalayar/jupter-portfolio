@@ -306,6 +306,18 @@ main {
   font-style: italic;
 }
 
+.now-list a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+  text-decoration-color: rgba(0, 0, 0, 0.28);
+}
+
+.now-list a:hover {
+  text-decoration-color: currentColor;
+}
+
 .now-list li:nth-child(2).reveal { transition-delay: 0.08s; }
 .now-list li:nth-child(3).reveal { transition-delay: 0.16s; }
 .now-list li:nth-child(4).reveal { transition-delay: 0.24s; }
